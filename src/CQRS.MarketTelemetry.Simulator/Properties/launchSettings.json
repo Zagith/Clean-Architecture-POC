@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "CQRS.MarketTelemetry.Simulator": {
+      "commandName": "Project",
+      "environmentVariables": {
+        "DOTNET_ENVIRONMENT": "Development"
+      }
+    }
+  }
+}

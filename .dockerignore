@@ -1,0 +1,24 @@
+# Files and directories excluded from the Docker build context.
+
+.env
+.env.*
+!.env.template
+
+*.user
+.vs/
+.idea/
+.git/
+
+obj/
+bin/
+
+# Certificates must never enter the build image
+certs/
+*.pfx
+*.pem
+*.key
+
+# Scripts and docs are not needed inside the image
+scripts/
+README.md
+setup.ps1
